@@ -1,6 +1,6 @@
 ## SNS profile entries — 2026-09-30
 
-/instagram/, /threads/, /x/ are dedicated profile entrances with self-canonical, noindex,follow and no sitemap listing. Instagram prioritizes usable tools, Threads the making records, X the author’s cross-brand activities. These routes do not change the four search surfaces, copy START articles, reopen IT Support or request Search Console indexing. Production and observation await the separate human gate.
+/instagram/, /threads/, /x/ are dedicated profile entrances with self-canonical, noindex,follow and no sitemap listing. Instagram prioritizes usable tools, Threads the making records, X the author’s cross-brand activities. These routes do not change the four search surfaces, copy START articles, reopen IT Support or request Search Console indexing. The three entrances have been publicly served since October 2026. The central Market Observer contract governs measurement.
 
 # KIKUTA / PEAKHEADZ / DAKE SERP CONQUEST
 
@@ -16,7 +16,7 @@
 
 ## 2026年9月の現在地
 
-- STARTは2026年9月8日に https://start.peakheadz.com/ で本番公開。制作過程の公開という責任を維持し、PEAKHEADZ TOPの既存navigationに小さなSTARTリンクを1つ置く。一般キーワードの大量獲得はPEAKHEADZ本体の役割にしない。
+- STARTは2026年9月8日に https://start.peakheadz.com/ で本番公開。制作過程の公開という責任を維持し、PEAKHEADZ TOPからSTARTへ案内し、About・Information・Orbit・CONNECTからも文脈に合う制作記録への入口を置く。一般キーワードの大量獲得はPEAKHEADZ本体の役割にしない。
 - 四surfaceの責任境界を維持する。STARTのConsent UI v2と同意時のProduction計測は実装・検証済み。v2 collector / dashboardとは区別し、Liteを置換しない。
 
 - PEAKHEADZ本体の2026年再編は完了。TOPは静かな玄関、Informationは現在活動の索引、Projectsは代表作、Orbitは全量側として運用する。
@@ -39,7 +39,7 @@
 - 各READMEは現在状態、技術構成、deploy、保守を扱う。
 - 本書は検索責任、検索意図別canonical、相互リンクとSERP公開順の領域だけを扱う。ブランドの統合・改名やdeploy承認を行わない。
 - しまりす不動産の検索責任と記事ロードマップは `SHIMARISU_SERP_CONQUEST_2.md`、横断EntityとSHIMARISU Product Lineは `peakheadz-project-index/rules/ENTITY_BRAND_GRAPH.md` を正本とする。
-- STARTのブランド・製品仕様はpeakheadz-start-site/ORIGINAL.md（repo作成前の起点仕様はpeakheadz-project-index/rules/PEAKHEADZ_START_SPEC.md）、制作循環はCONTENT_OS_RULE.md、KGI/KPIはmarket-observer/00_core/V2_FRAMEWORK.mdが正本。
+- STARTのブランド・製品仕様はpeakheadz-start-site/ORIGINAL.md（repo作成前の起点仕様はpeakheadz-project-index/archive/PEAKHEADZ_START_SPEC.md）、制作循環の参照はpeakheadz-project-index/reference/CONTENT_OS.md。現行の観測・配布契約はmarket-observer/00_core/sites.yamlが正本。
 
 検索責任、URLの役割、SERP公開順、相互リンク方針を変更する場合は本書を更新し、現在の実装状態は対象READMEへ反映する。領域の衝突は関係正本を整合させ、一つの文書で他領域を上書きしない。
 

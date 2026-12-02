@@ -342,7 +342,7 @@
       "brand": "DAKE",
       "platform": "website",
       "accountName": "DAKE Store",
-      "description": "用途から選べるDAKEのアプリ。各商品の詳細と入手先へ。",
+      "description": "Windows向けDAKEアプリと実務パックの公式ストア。用途から選んで、商品ページへ。",
       "category": "Apps & Tools",
       "status": "active",
       "featured": true,
@@ -369,7 +369,7 @@
       "brand": "Japan Memory Lane",
       "platform": "website",
       "accountName": "Japan Memory Lane",
-      "description": "写真と言葉で、日本の静かな記憶を残す。",
+      "description": "七枚の写真を巡り、一枚だけ持ち帰る。写真と言葉でたどる日本の記憶。",
       "category": "Other Projects",
       "status": "active",
       "featured": false,
@@ -445,19 +445,19 @@
       "verificationSha256": "468ec316b8f2849984281d6ad5d101bee23c0b13bd0241345be9351a43554fed"
     }
   },
-  "dake_pdf_merge_booth": {
-    "name": "DakePDF結合（BOOTH）",
-    "url": "https://peakheadz.booth.pm/items/8448196",
-    "source": "dake-store-site/public/assets/data/store_products.generated.json item dake_pdf_merge; anonymous HTTP 200, matching product/shop title, purchase control and InStock observed 2026-10-19",
+  "dake_pdf_merge_store": {
+    "name": "DakePDF結合（応援購入版）",
+    "url": "https://store.dakeapp.com/product/?id=dake_pdf_merge",
+    "source": "DAKE Store public product catalog; DAKE_series/00_core/DAKE_RELEASE_FLOW.md",
     "youtube": {
       "status": "active",
       "kind": "support",
-      "description": "公開中のDakePDF結合を購入して、DAKEの制作を応援できます。価格と内容は商品ページでご確認ください。",
-      "cta": "BOOTHの商品を見る",
-      "verifiedAt": "2026-10-19",
+      "description": "DakePDF結合の応援購入版をDAKE Storeで入手すると、DAKEの制作を応援できます。無料版は製品ページから使えます。",
+      "cta": "公式ストアで応援購入版を見る",
+      "verifiedAt": "2026-12-02",
       "verificationSource": "docs/youtube/LINK_VERIFICATION.md",
       "productRef": "dake_pdf_merge",
-      "verificationSha256": "e11b7fabd4387ff06fdb4f18a7a7a31336714263a2edb5d1ca1276597a34e6c0"
+      "verificationSha256": "b849f4253979172cb4c35f6bf9f5d84788c966b2ba8e176d0efac2551d758418"
     }
   },
   "yukiz_instagram": {
