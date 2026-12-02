@@ -30,7 +30,7 @@ export function validate({config,catalog}){
   if(meta.kind==='product'&&(meta.productId!==id||!meta.headline))throw Error('Product identity missing');
  }
  if(catalog[config.channelRef]?.youtube?.kind!=='channel'||catalog[config.channelRef].youtube.status!=='active'||!/^UC[\w-]{22}$/.test(catalog[config.channelRef].youtube.channelId))throw Error('Verified YouTube channel required');
- if(catalog[config.supportRef]?.youtube?.kind!=='support'||new URL(catalog[config.supportRef].url).hostname!=='peakheadz.booth.pm')throw Error('Verified BOOTH support destination required');
+ if(catalog[config.supportRef]?.youtube?.kind!=='support'||new URL(catalog[config.supportRef].url).hostname!=='store.dakeapp.com')throw Error('Verified DAKE Store support destination required');
  // One URL source per destination; generated HTML/JSON are views, not editable registries.
  const urls=new Map();for(const [id,row]of Object.entries(catalog)){if(!refs.includes(id)||row.youtube.status==='hidden')continue;if(urls.has(row.url))throw Error('Duplicate URL in catalog');urls.set(row.url,id);}
  return true;
@@ -52,7 +52,7 @@ export function render(data,template){
   APPS:visible('appRefs').map((id,i)=>destination(id,catalog[id],i)).join('\n'),
   SERVICES:visible('serviceRefs').map((id,i)=>destination(id,catalog[id],i)).join('\n'),
   SOCIAL:visible('socialRefs').map(id=>{const r=catalog[id],m=r.youtube;return `<li><a class="yt-social" ${attributes(id)} href="${escape(r.url)}"><span class="yt-social-heading"><strong>${escape(platforms[m.platform])}</strong>${arrow}</span><span class="yt-handle">${escape(r.name)}</span><span class="yt-description">${escape(m.brand)}</span></a></li>`;}).join('\n'),
-  SUPPORT:support.youtube.status==='active'?`<p>${escape(support.youtube.description)}</p><a class="yt-button yt-button-light" ${attributes(config.supportRef)} href="${escape(support.url)}">${escape(support.youtube.cta)} ${arrow}</a><p class="yt-support-note">${escape(support.name)} · 購入先はBOOTHです。</p>`:'<p>応援先は、公開確認が整ってからご案内します。</p>'};
+  SUPPORT:support.youtube.status==='active'?`<p>${escape(support.youtube.description)}</p><a class="yt-button yt-button-light" ${attributes(config.supportRef)} href="${escape(support.url)}">${escape(support.youtube.cta)} ${arrow}</a><p class="yt-support-note">${escape(support.name)} · DAKE Store</p>`:'<p>応援先は、公開確認が整ってからご案内します。</p>'};
  return template.replace(/{{([A-Z_]+)}}/g,(_,key)=>{if(!(key in fields))throw Error('Unknown template field: '+key);return fields[key];});
 }
 export function destinations(data){

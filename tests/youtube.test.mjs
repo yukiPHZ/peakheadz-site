@@ -24,8 +24,8 @@ test('data-only ordering/selection affects featured cards and the first app CTA'
  assert.deepEqual(destinations(d).products.map(p=>p.productId),['test_product','dake_pdf_merge']);
 });
 test('hidden entries never leak in HTML, hero CTAs or product manifest',()=>{
- const d=clone();d.catalog.dake_pdf_merge.youtube.status='hidden';d.catalog.yukiz_instagram.youtube.status='hidden';d.catalog.dake_pdf_merge_booth.youtube.status='hidden';
- const html=render(d,template);for(const value of [data.catalog.dake_pdf_merge.url,data.catalog.yukiz_instagram.url,data.catalog.dake_pdf_merge_booth.url])assert.ok(!html.includes(value));
+ const d=clone();d.catalog.dake_pdf_merge.youtube.status='hidden';d.catalog.yukiz_instagram.youtube.status='hidden';d.catalog.dake_pdf_merge_store.youtube.status='hidden';
+ const html=render(d,template);for(const value of [data.catalog.dake_pdf_merge.url,data.catalog.yukiz_instagram.url,data.catalog.dake_pdf_merge_store.url])assert.ok(!html.includes(value));
  assert.deepEqual(destinations(d).products,[]);
 });
 test('missing verification, unknown IDs, wrong kinds, unsafe links and accidental URL changes fail closed',()=>{

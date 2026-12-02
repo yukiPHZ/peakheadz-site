@@ -1,3 +1,14 @@
+# PEAKHEADZ Site
+
+## 現在の公開情報と参照先（2026-12-02）
+
+- TOPは活動母体の入口です。Projectsは現役の代表作、Informationは運営情報と公開先、Orbitは試作・保守・終了を含む活動の記録、CONNECTはSNSと作品への入口を扱います。
+- [PEAKHEADZ START](https://start.peakheadz.com/) は制作過程の公開先です。製品・作品の紹介や利用は各ブランドの正式サイトが担当します。
+- DAKE Storeの現行カタログはWindowsアプリ46本とパック3本です。しまりすくん 実務判断Packも含まれます。有料販売は公式ストア、BOOTHの無料導線はDakePDF結合です。各商品ORIGINALとDAKE Storeの生成済みカタログを参照します。
+- Orbitの集計対象はページ内の掲載項目です。Sites 18、Desktop Apps 70、Linked Domains 19、Public Repositories 4、状態別102件（運用67、実験6、保守6、凍結・終了23）。Desktop Appsは公開GitHubの `01_apps/` のフォルダ単位です。販売中の本数とは区別します。
+- 横断索引とブランド関係は `peakheadz-project-index`、共通仕様は `peakheadz-standards`、解析の対象・alias・配布設定は `market-observer/00_core/sites.yaml` を参照します。実受信は観測期間ごとに週報・受信証跡で確認します。
+- 以下の公開・レビュー記録は、各日付時点の履歴です。
+
 ## PEAKHEADZ top / AdSense removal / OGP — 2026-11-07
 
 TOPは正式ロゴ、`Stay motion.` と3点のブランド表現を維持し、その後に「実務道具、Webサービス、メディア、実験。」を置く。直接navigationは About / Projects / DAKE / START / Connect / Orbit の6件。Information、YouTube、GitHubは削除せず、About / Connect / footer等から到達できる状態を維持する。
@@ -38,9 +49,9 @@ Rollback: revert only this feature’s site commit and paired central contract a
 
 STARTの本番公開に合わせ、TOPの既存navigationへ通常テキストリンクを1つ追加。表示はSTART、接続先は https://start.peakheadz.com/ 。既存の階層・CSS・JavaScript・analyticsを変更しない。IT Support / quiet workflowの凍結を維持。SERPの四surface責任分担は docs/serp-conquest/README.md を参照。
 
-# PEAKHEADZ Site
+# サイト運用
 
-## Phase 2仕様の現在地
+## Phase 2仕様の検討履歴
 
 Content OS: specified。START: planned / not implemented。Market Observer v2: specified / runtime not implemented。Consent UI v2: specified / migration pending。今回の変更はREADMEとSERP仕様だけで、public、runtime、sitemap、Productionには反映しない。
 
@@ -54,7 +65,7 @@ PEAKHEADZは、菊田幸彦がつくる実務道具、Webサービス、メデ�
 
 ## SERP CONQUEST 正本
 
-- `docs/serp-conquest/README.md` を、`peakheadz.com`、`start.peakheadz.com`（planned）、`tools.dakeapp.com`、`yukihikokikuta.com` の四surfaceを横断する大規模サープコンクエストの正本とする。
+- `docs/serp-conquest/README.md` を、`peakheadz.com`、`start.peakheadz.com`、`tools.dakeapp.com`、`yukihikokikuta.com` の四surfaceを横断する大規模サープコンクエストの正本とする。
 - DAKEの中心思想、四surfaceの役割、過去の公開候補・実装順（検討履歴）、重複禁止、計測方針を同文書で管理する。
 - 四surfaceの役割、URLの責任、SERP公開順、相互リンク方針を変更する場合は、同文書を先に更新する。
 - PEAKHEADZ本体は一般検索キーワードの大量獲得を担当せず、活動母体としてPEAKHEADZ、ピークヘッズ、菊田幸彦との関係を受け止める。
@@ -66,7 +77,7 @@ PEAKHEADZは、菊田幸彦がつくる実務道具、Webサービス、メデ�
 
 合言葉は "Stay motion."。TOPは作品一覧や販売ページにせず、PEAKHEADZという場所へ入る静かな玄関として保つ。
 
-## 現在の活動の扱い
+## 代表作を追加した際の記録
 
 - TOPは静かな玄関のまま、Projectsで現在の代表的な活動を扱う。DAKEの直後にNICE SKILL、Japan Memory Laneを置き、色やバッジで強調しない。
 - ORBITではNICE SKILLを、NICE KIPとは別の運用中の活動・作品群として扱う。代表例だけを添え、satellite全量はNICE SKILLの `/works/` に委ねる。
