@@ -4,7 +4,7 @@
 
 - TOPは活動母体の入口です。Projectsは現役の代表作、Informationは運営情報と公開先、Orbitは試作・保守・終了を含む活動の記録、CONNECTはSNSと作品への入口を扱います。
 - [PEAKHEADZ START](https://start.peakheadz.com/) は制作過程の公開先です。製品・作品の紹介や利用は各ブランドの正式サイトが担当します。
-- DAKE Storeの現行カタログはWindowsアプリ46本とパック3本です。しまりすくん 実務判断Packも含まれます。有料販売は公式ストア、BOOTHの無料導線はDakePDF結合です。各商品ORIGINALとDAKE Storeの生成済みカタログを参照します。
+- DAKE Storeの現行カタログはWindowsアプリ46本とパック3本（DAKE 書類整理パック・DAKE メール準備パック・しまりすくん v2.0）です。有料販売は公式ストア、BOOTHの無料導線はDakePDF結合です。各商品ORIGINALとDAKE Storeの生成済みカタログを参照します。
 - Orbitの集計対象はページ内の掲載項目です。Sites 18、Desktop Apps 70、Linked Domains 19、Public Repositories 4、状態別102件（運用67、実験6、保守6、凍結・終了23）。Desktop Appsは公開GitHubの `01_apps/` のフォルダ単位です。販売中の本数とは区別します。
 - 横断索引とブランド関係は `peakheadz-project-index`、共通仕様は `peakheadz-standards`、解析の対象・alias・配布設定は `market-observer/00_core/sites.yaml` を参照します。実受信は観測期間ごとに週報・受信証跡で確認します。
 - 以下の公開・レビュー記録は、各日付時点の履歴です。
