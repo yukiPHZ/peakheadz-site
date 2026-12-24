@@ -21,5 +21,9 @@
     "creator_profile",
     "thanks"
   ],
+  "featuredPickIds": [
+    "start_ai_nurtures_ai",
+    "dake_notion_card"
+  ],
   "comingNextIds": []
 }

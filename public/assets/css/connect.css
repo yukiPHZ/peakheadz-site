@@ -12,6 +12,7 @@
 .creator-ja { font-size: 12px; margin-top: 4px; }
 .connect-copy { font-size: clamp(21px, 4.5vw, 32px); line-height: 1.65; letter-spacing: .04em; margin: 28px 0 12px; }
 .section-note { font-size: 14px; }
+.connect-lead { font-size: 15px; line-height: 1.9; color: #d0d0d6; max-width: 58ch; margin-top: 4px; }
 .connect-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .connect-actions a { min-height: 48px; padding: 10px 20px; border: 1px solid #45454d; border-radius: 6px; font-size: 14px; }
 .connect-actions .primary-action { background: #245bc5; border-color: #245bc5; color: #fff; }

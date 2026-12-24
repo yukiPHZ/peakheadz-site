@@ -414,6 +414,42 @@
       "verificationSha256": "24dcaa44980acb4950e942b267fda77b133f5eeda32cfa11d0ad3deb6e4781f4"
     }
   },
+  "dake_notion_card": {
+    "name": "Dake名刺管理 for Notion",
+    "url": "https://dakeapp.com/notion-card/",
+    "source": "DAKE公式LP https://dakeapp.com/notion-card/ anonymous HTTP 200 and title/description verified 2026-12-25",
+    "connect": {
+      "brand": "DAKE",
+      "platform": "website",
+      "accountName": "Dake名刺管理 for Notion",
+      "description": "名刺をNotionで管理するテンプレートと導入支援。公式ページで内容と購入方法を確認できます。",
+      "category": "Apps & Tools",
+      "status": "active",
+      "featured": true,
+      "displayOrder": 43,
+      "verifiedAt": "2026-12-25",
+      "cta": "公式ページを見る",
+      "verificationSource": "https://dakeapp.com/notion-card/"
+    }
+  },
+  "start_ai_nurtures_ai": {
+    "name": "ピズがボットを育てる",
+    "url": "https://start.peakheadz.com/shipments/ai-nurtures-ai-20261223/",
+    "source": "PEAKHEADZ START published article 2026-12-23; anonymous HTTP 200, H1/title ピズがボットを育てる matched 2026-12-25",
+    "connect": {
+      "brand": "PEAKHEADZ START",
+      "platform": "website",
+      "accountName": "ピズがボットを育てる",
+      "description": "菊田幸彦が名付けたChatGPTのDot（ドッツ）「ピズ（PIZ）」がORCAの仲間を育てる。仕組みと6つの工程、できたことと課題を無料で公開。",
+      "category": "Making & Reviews",
+      "status": "active",
+      "featured": true,
+      "displayOrder": 44,
+      "verifiedAt": "2026-12-25",
+      "cta": "無料で読む",
+      "verificationSource": "https://start.peakheadz.com/shipments/ai-nurtures-ai-20261223/"
+    }
+  },
   "dake_pdf_merge": {
     "name": "DakePDF結合",
     "url": "https://dakeapp.com/apps/pdf-merge/",

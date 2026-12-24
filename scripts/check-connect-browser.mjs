@@ -31,10 +31,12 @@ try {
       canonical:document.querySelector('[rel="canonical"]').href,
       socialLinks:document.querySelectorAll('[data-placement="follow"]').length,
       featuredLinks:document.querySelectorAll('[data-placement="featured"]').length,
+      featuredPickLinks:document.querySelectorAll('#featured [data-mo-cta="start_ai_nurtures_ai"], #featured [data-mo-cta="dake_notion_card"]').length,
+      featuredFirst:document.querySelector('#featured h2').closest('section').nextElementSibling.id==='follow',
       noindex:!!document.querySelector('meta[name="robots"][content*="noindex"]')
     }));
     assert.equal(audit.scrollWidth,width); assert.deepEqual(audit.tooSmall,[]); assert.deepEqual(audit.brokenImages,[]); assert.equal(audit.unsafe,0);
-    assert.equal(audit.canonical,'https://peakheadz.com/connect');assert.equal(audit.socialLinks,9);assert.equal(audit.featuredLinks,4);assert.equal(audit.noindex,false);
+    assert.equal(audit.canonical,'https://peakheadz.com/connect');assert.equal(audit.socialLinks,9);assert.equal(audit.featuredLinks,6);assert.equal(audit.featuredPickLinks,2);assert.equal(audit.featuredFirst,true);assert.equal(audit.noindex,false);
     await page.locator('#projects summary').click();
     await page.screenshot({path:`.cache/connect/${width}.png`,fullPage:true});
     results.push(audit);
@@ -43,12 +45,12 @@ try {
   await page.goto(origin+'/connect'); await page.keyboard.press('Tab');
   assert.equal(await page.locator(':focus').textContent(),'本文へ進む');
   await page.keyboard.press('Enter'); assert.equal(await page.locator(':focus').getAttribute('id'),'main');
-  await page.locator('a[href="#follow"]').click(); assert.match(page.url(),/#follow$/);
+  await page.locator('.connect-actions .primary-action').click(); assert.match(page.url(),/#featured$/);
   await page.setViewportSize({width:320,height:900});
   await page.evaluate(()=>{const list=document.querySelector('.social-grid');for(let i=0;i<12;i++)list.append(list.firstElementChild.cloneNode(true));});
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),320);
   const noJS=await browser.newContext({javaScriptEnabled:false});const staticPage=await noJS.newPage();
-  await staticPage.goto(origin+'/connect');assert.equal(await staticPage.locator('[data-placement="follow"]').count(),9);await noJS.close();
+  await staticPage.goto(origin+'/connect');assert.equal(await staticPage.locator('[data-placement="follow"]').count(),9);assert.equal(await staticPage.locator('#featured [data-placement="featured"]').count(),6);assert.equal(await staticPage.locator('#featured [data-mo-cta="start_ai_nurtures_ai"] .card-title').textContent(),'ピズがボットを育てる');await noJS.close();
   assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
   for(const route of ['/','/about','/information','/projects/','/orbit/','/instagram/','/threads/','/x/']) {
     const r=await page.goto(origin+route); assert.equal(r.status(),200); assert.ok(await page.locator('h1').count());

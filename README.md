@@ -31,6 +31,7 @@ AdSense loaderは公開HTMLから撤去し、PEAKHEADZでは使用しない。GA
 
 - リンクURLの正本は既存 `data/profile-catalog.json`。CONNECT用の公開状態・説明・確認日・順序を各項目の `connect` に追加した。既存 `name` / `url` / `source` の意味は維持する。
 - `data/connect.json` は表示する参照IDのみを選ぶ。URLを重複管理しない。注目作品は台帳の `connect.featured` で切り替える。
+- `data/connect.json` の `featuredPickIds` はFEATURED先頭に置く注目導線（START制作記録・Dake名刺管理 for Notion）を参照する。中央 `sites.yaml` の `peakheadz_brand` `/connect` 固定CTAと `aliases.cta_ids` に登録し、`connect_featured` グループの `cta_id` で区別する（`start_ai_nurtures_ai` / `dake_notion_card`）。runtimeは `python tools/site.py install --target-id peakheadz_site --site-root <peakheadz-site>` で正規exportし、`data-mo-cta` / `data-placement` を付ける。同意・送信先は既存のまま、計測は同意後の `cta_click` のみで購入因果は推定しない。ヒーローCTAは「作品・道具を見つける」→FEATURED、「制作記録を読む」→START記事の順、FEATUREDはFOLLOWより前に置く。ヒーローのSTARTリンクはカードと同じURLのため計測属性を付けず二重計測しない。
 - SNS追加は台帳へ公開確認済み項目を追加し、表示IDへ登録する。`active` はURL・確認日・出典必須。`planned` は `announcementApprovedAt` 必須・URL禁止・クリック不可。`hidden` は公開HTMLへ出力しない。公開予定の登録は現在0件。
 - 生成: `node scripts/generate-connect.mjs`。確認: `node scripts/generate-connect.mjs --check`、`node --test tests/connect.test.mjs`。サイトマップ: `node scripts/generate-sitemap.js`。生成物もcommitする。Pagesの既存build設定は変更しない。
 - ローカル確認: `node scripts/preview-connect.mjs` → `http://127.0.0.1:8788/connect`。ブラウザ検証は `node scripts/check-connect-browser.mjs <既存playwright-coreの絶対パス> <Chromium実行ファイルの絶対パス>`。依存の新規導入は不要。

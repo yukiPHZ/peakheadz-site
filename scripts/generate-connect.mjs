@@ -41,6 +41,16 @@ export function validate(data) {
     }
     if (item.status === 'planned' && (!item.announcementApprovedAt || item.url)) throw Error('Planned items need approval and must not expose URLs');
   }
+  // Featured picks use the same tracked CTA contract as other CONNECT cards (registered in central sites.yaml).
+  for (const item of data.featuredPicks || []) {
+    if (!/^[a-z][a-z0-9_]{1,63}$/.test(item.id) || ids.has(item.id)) throw Error('Invalid/duplicate ID');
+    ids.add(item.id);
+    if (item.status !== 'active') throw Error('Featured picks must be active');
+    for (const key of ['brand','platform','accountName','description','category']) if (!item[key]) throw Error(`Missing ${key}`);
+    if (!platforms[item.platform]) throw Error('Unknown platform');
+    validateURL(item.url);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(item.verifiedAt || '') || !item.source) throw Error('Active links need verification and source');
+  }
   if (data.analytics.enabled !== false) throw Error('Central analytics onboarding is required before enabling');
 }
 const sorted = (items) => [...items].sort((a,b) => a.displayOrder-b.displayOrder);
@@ -58,7 +68,8 @@ export function render(data, template) {
   const visible = sorted(data.links.filter(x => x.status !== 'hidden'));
   const socials = visible.filter(x => x.category === 'social');
   const follow = [...new Set(socials.map(x => x.brand))].map(brand => `<div class="brand-group"><h3>${escape(brand)}</h3><ul class="connect-grid social-grid">${socials.filter(x=>x.brand===brand).map(x=>card(x,'follow',true)).join('\n')}</ul></div>`).join('\n');
-  const featured = visible.filter(x => x.status === 'active' && x.featured).map(x=>card(x,'featured')).join('\n');
+  const picked = (data.featuredPicks || []).map(x => card(x, 'featured')).join('\n');
+  const featured = [picked, visible.filter(x => x.status === 'active' && x.featured).map(x=>card(x,'featured')).join('\n')].filter(Boolean).join('\n');
   const projects = ['Web Experiences','Apps & Tools','Making & Reviews','Other Projects'].map(category => `<div class="brand-group"><h3>${category}</h3><ul class="connect-grid">${visible.filter(x=>x.category===category).map(x=>card(x,'projects')).join('\n')}</ul></div>`).join('\n');
   const coming = sorted(data.comingNext.filter(x=>x.status!=='hidden')).map(x=>card(x,'coming_next')).join('\n');
   return template.replace('{{FOLLOW}}',follow).replace('{{FEATURED}}',featured).replace('{{PROJECTS}}',projects).replace('{{COMING_NEXT}}',coming ? `<ul class="connect-grid">${coming}</ul>` : '<p class="section-note">次の公開情報は、準備が整い次第ここでお知らせします。</p>');
@@ -74,7 +85,7 @@ export function loadData() {
     if (!row || !row.connect) throw Error(`Unknown CONNECT catalog ID: ${id}`);
     return {...row.connect, id, url:row.url, source:row.source};
   };
-  return {...config,links:config.linkIds.map(resolve),comingNext:config.comingNextIds.map(resolve)};
+  return {...config,links:config.linkIds.map(resolve),featuredPicks:(config.featuredPickIds || []).map(resolve),comingNext:config.comingNextIds.map(resolve)};
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const html = generate();
