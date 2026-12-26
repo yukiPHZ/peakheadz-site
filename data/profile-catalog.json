@@ -557,5 +557,35 @@
       "verificationSource": "docs/youtube/EXPANSION_20261020.md",
       "verificationSha256": "aa8f95da96506ca5142436cf9bc483fda9de20def75c37e063d981d636ca1aee"
     }
+  },
+  "shimarisu_v2": {
+    "name": "しまりすくん v2.0",
+    "url": "https://shimarisu.dakeapp.com/",
+    "source": "PEAKHEADZ public information/projects existing link; goods page reference 2026-12-26"
+  },
+  "kokuchijiko": {
+    "name": "告知事項",
+    "url": "https://kokuchijiko.peakheadz.com/",
+    "source": "data/legacy-revival.json verifiedOfficialUrl; goods page reference 2026-12-26"
+  },
+  "note_profile": {
+    "name": "note（菊田幸彦）",
+    "url": "https://note.com/yukihikokikuta",
+    "source": "PRESS goods page draft spec 2026-12-26; existing note profile"
+  },
+  "note_tools": {
+    "name": "不動産実務10年超の42歳会社員が、AIと「正本主義」で49個の道具を作った話（はじめての方へ）",
+    "url": "https://note.com/yukihikokikuta/n/n44101d4b6e3c",
+    "source": "PRESS goods page draft spec 2026-12-26; related free article"
+  },
+  "suzuri_yukiz": {
+    "name": "SUZURIショップ",
+    "url": "https://suzuri.jp/yuki_PHZ",
+    "source": "PRESS goods page draft spec 2026-12-26; existing SUZURI shop"
+  },
+  "goods": {
+    "name": "GOODS",
+    "url": "https://peakheadz.com/goods/",
+    "source": "PEAKHEADZ goods page canonical; local implementation candidate 2026-12-26"
   }
 }

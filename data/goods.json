@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "canonicalPath": "/goods/",
+  "analytics": {
+    "enabled": false,
+    "reason": "No approved central route contract for /goods/; do not load analytics or modify saved consent."
+  },
+  "shopRef": "suzuri_yukiz",
+  "storyArticleRef": "note_tools",
+  "storyProfileRef": "note_profile",
+  "otherLinks": [
+    {
+      "ref": "dake",
+      "label": "TOOLS",
+      "description": "仕事の「あとちょっと」を軽くする、Windows向けの小さな実務ツール。"
+    },
+    {
+      "ref": "shimarisu_v2",
+      "label": "APPS",
+      "description": "書類・日程・メールの準備を1画面にまとめた、デスクトップの相棒。"
+    },
+    {
+      "ref": "shimarisu_fudosan",
+      "label": "MEDIA",
+      "description": "中古戸建の実務情報メディア。住まいの相談窓口は、しまりす不動産にあります。"
+    },
+    {
+      "ref": "kokuchijiko",
+      "label": "STORY",
+      "description": "不動産ミステリー。人物図鑑を公開中、本編は準備中です。"
+    }
+  ],
+  "series": [
+    {
+      "id": "shimarisu",
+      "name": "しまりすくん",
+      "description": "しまりすくん v2.0 の相棒。スーツを着た、架空のキャラクターです。",
+      "className": "series-shimarisu"
+    },
+    {
+      "id": "dake",
+      "name": "DAKE",
+      "description": "仕事の「あとちょっと」を軽くする、実在のWindowsツールのロゴ。",
+      "className": "series-dake"
+    },
+    {
+      "id": "sewing",
+      "name": "ソーイング",
+      "description": "ソーイングから生まれたデザイン。",
+      "className": "series-sewing"
+    }
+  ],
+  "products": [
+    {
+      "id": "shimarisu-sticker",
+      "series": "shimarisu",
+      "title": "しまりすくん",
+      "type": "ステッカー",
+      "url": "https://suzuri.jp/yuki_PHZ/20162652/sticker/m/white",
+      "image": "/assets/goods/shimarisu-sticker.webp",
+      "alt": "セージ色の背景に、スーツを着て手を振るしまりすくんのステッカー"
+    },
+    {
+      "id": "shimarisu-badge",
+      "series": "shimarisu",
+      "title": "しまりすくん",
+      "type": "缶バッジ",
+      "url": "https://suzuri.jp/yuki_PHZ/20162652/can-badge/75mm/white",
+      "image": "/assets/goods/shimarisu-badge.webp",
+      "alt": "丸い缶バッジに描かれた、スーツ姿のしまりすくん"
+    },
+    {
+      "id": "shimarisu-keychain",
+      "series": "shimarisu",
+      "title": "しまりすくん",
+      "type": "アクリルキーホルダー",
+      "url": "https://suzuri.jp/yuki_PHZ/20162652/acrylic-keychain/50x50mm/clear",
+      "image": "/assets/goods/shimarisu-keychain.webp",
+      "alt": "透明な四角いアクリルキーホルダーに描かれた、スーツ姿のしまりすくん"
+    },
+    {
+      "id": "shimarisu-mug",
+      "series": "shimarisu",
+      "title": "しまりすくん マグカップ「そっと側に。」",
+      "type": "マグカップ",
+      "url": "https://suzuri.jp/yuki_PHZ/21917297/mug/m/white",
+      "image": "/assets/goods/shimarisu-mug.webp",
+      "alt": "白いマグカップの取っ手の反対面に、スーツ姿のしまりすくんと「そっと側に。」の文字が入ったデザイン"
+    },
+    {
+      "id": "shimarisu-pouch",
+      "series": "shimarisu",
+      "title": "しまりすくん フラットポーチ「そっと側に。」",
+      "type": "フラットポーチ",
+      "url": "https://suzuri.jp/yuki_PHZ/21917363/flat-pouch/s/natural",
+      "image": "/assets/goods/shimarisu-pouch.webp",
+      "alt": "ナチュラル色のフラットポーチに、しまりすくんの顔と「そっと側に。」の文字が描かれたデザイン"
+    },
+    {
+      "id": "shimarisu-tape",
+      "series": "shimarisu",
+      "title": "しまりすくんとDAKE マスキングテープ",
+      "type": "マスキングテープ",
+      "url": "https://suzuri.jp/yuki_PHZ/21917387/masking-tape/15mm/white",
+      "image": "/assets/goods/shimarisu-tape.webp",
+      "alt": "しまりすくんの顔とDAKEロゴが並んだマスキングテープ"
+    },
+    {
+      "id": "dake-sticker",
+      "series": "dake",
+      "title": "DAKEロゴ",
+      "type": "ステッカー",
+      "url": "https://suzuri.jp/yuki_PHZ/20162965/sticker/m/white",
+      "image": "/assets/goods/dake-sticker.webp",
+      "alt": "白地に黒い円形のDAKEロゴが入ったステッカー"
+    },
+    {
+      "id": "dake-badge",
+      "series": "dake",
+      "title": "DAKEロゴ",
+      "type": "缶バッジ",
+      "url": "https://suzuri.jp/yuki_PHZ/20162965/can-badge/75mm/white",
+      "image": "/assets/goods/dake-badge.webp",
+      "alt": "黒い円形のDAKEロゴの缶バッジ"
+    },
+    {
+      "id": "dake-keychain",
+      "series": "dake",
+      "title": "DAKEロゴ",
+      "type": "アクリルキーホルダー",
+      "url": "https://suzuri.jp/yuki_PHZ/20162965/acrylic-keychain/50x50mm/clear",
+      "image": "/assets/goods/dake-keychain.webp",
+      "alt": "透明な四角いアクリルキーホルダーに黒いDAKEロゴ"
+    },
+    {
+      "id": "sewing-badge",
+      "series": "sewing",
+      "title": "SEWING WORKOUT",
+      "type": "缶バッジ",
+      "url": "https://suzuri.jp/yuki_PHZ/18957524/can-badge/75mm/white",
+      "image": "/assets/goods/sewing-badge.webp",
+      "alt": "白黒の人物イラストとSEWING WORKOUTの文字の缶バッジ"
+    },
+    {
+      "id": "sewing-sticker",
+      "series": "sewing",
+      "title": "SEWING WORKOUT",
+      "type": "ステッカー",
+      "url": "https://suzuri.jp/yuki_PHZ/18957524/sticker/m/white",
+      "image": "/assets/goods/sewing-sticker.webp",
+      "alt": "白黒の人物イラストとSEWING WORKOUTの文字のステッカー"
+    },
+    {
+      "id": "stitch-sticker",
+      "series": "sewing",
+      "title": "Stitch by stitch, Strive by strive.",
+      "type": "ステッカー",
+      "url": "https://suzuri.jp/yuki_PHZ/18917174/sticker/m/white",
+      "image": "/assets/goods/stitch-sticker.webp",
+      "alt": "紺色の地に「Stitch by stitch, Strive by strive.」の白い文字のステッカー"
+    },
+    {
+      "id": "stitch-keychain",
+      "series": "sewing",
+      "title": "Stitch by stitch, Strive by strive.",
+      "type": "アクリルキーホルダー",
+      "url": "https://suzuri.jp/yuki_PHZ/18917174/acrylic-keychain/50x50mm/clear",
+      "image": "/assets/goods/stitch-keychain.webp",
+      "alt": "紺色の四角に「Stitch by stitch, Strive by strive.」の白い文字のアクリルキーホルダー"
+    }
+  ]
+}

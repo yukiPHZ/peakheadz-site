@@ -9,6 +9,14 @@
 - 横断索引とブランド関係は `peakheadz-project-index`、共通仕様は `peakheadz-standards`、解析の対象・alias・配布設定は `market-observer/00_core/sites.yaml` を参照します。実受信は観測期間ごとに週報・受信証跡で確認します。
 - 以下の公開・レビュー記録は、各日付時点の履歴です。
 
+## GOODS — Production / 2026-12-27
+
+- `/goods/` は既存SUZURI店「ユキズ」のグッズと制作背景を紹介する入口です。販売・決済・在庫・発送はSUZURI側で行い、静的ページに価格や商品数を固定しません（最新価格は各カードのSUZURIリンク先）。
+- 正本データは `data/goods.json` と既存 `data/profile-catalog.json` のcanonical URL参照。`node scripts/generate-goods.mjs` で `public/goods/index.html` を生成し、`--check` で一致確認します。商品画像は `public/assets/goods/`、CSSは `public/assets/css/goods.css`（`.goods-page` 配下にスコープ）。
+- LINEスタンプは審査申請中の事実表示のみ（画像・価格・購入URLなし）。noteは関連する無料記事1本とプロフィールのみ。告知事項は公開済みテキストリンクのみで未公開素材を使いません。
+- `/connect` のFEATUREDにGOODS入口を1枚（既存の計測付きリンクには触れず、未登録のdata-mo-ctaも付与しない）。sitemapは `node scripts/generate-sitemap.js`。GOODSページは中央route contract未登録のため解析スクリプトを読み込みません。
+- 検証: `node --test tests/connect.test.mjs tests/youtube.test.mjs tests/goods.test.mjs`、各generatorの `--check`。2026-12-27 本人承認（グッズ紹介ページを本番反映）に基づき、`/goods/`・`/connect`入口・sitemapを本番反映。SUZURI/LINE/noteの設定は未変更です。
+
 ## PEAKHEADZ top / AdSense removal / OGP — 2026-11-07
 
 TOPは正式ロゴ、`Stay motion.` と3点のブランド表現を維持し、その後に「実務道具、Webサービス、メディア、実験。」を置く。直接navigationは About / Projects / DAKE / START / Connect / Orbit の6件。Information、YouTube、GitHubは削除せず、About / Connect / footer等から到達できる状態を維持する。
