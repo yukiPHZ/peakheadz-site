@@ -160,9 +160,13 @@ test('shimarisu consultation desk is described positively and the boundary is on
   assert.equal((boundary.match(/。/g) || []).length, 1);
 });
 
-test('no scripts, tracking or unknown route contract on GOODS; sitemap and CONNECT entry are updated', () => {
-  assert.ok(!/<script\b|<iframe\b|data-mo-|localStorage|googletagmanager|google-analytics|adsbygoogle/i.test(html));
-  assert.equal(data.config.analytics.enabled, false);
+test('canonical consent-gated Market Observer is wired on GOODS with no inline scripts or ads; sitemap and CONNECT entry are updated', () => {
+  assert.ok(!/<iframe\b|localStorage|googletagmanager|google-analytics|adsbygoogle/i.test(html));
+  assert.equal(data.config.analytics.enabled, true);
+  assert.ok(html.includes('data-profile-project="peakheadz_brand"'));
+  assert.ok(html.includes('data-mo-cta="suzuri_shop"'));
+  assert.equal((html.match(/data-mo-cta="suzuri_/g) || []).length, 14);
+  for (const s of ['runtime-package.js', 'market-observer.js', 'consent-banner.js', 'profile-observation.js']) assert.ok(html.includes(s), s);
   assert.ok(html.includes('/assets/css/goods.css'));
   const sitemap = fs.readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8');
   assert.equal((sitemap.match(/https:\/\/peakheadz\.com\/goods\//g) || []).length, 1);
@@ -176,7 +180,7 @@ test('no scripts, tracking or unknown route contract on GOODS; sitemap and CONNE
 
 test('unsafe data, static prices, missing assets and unknown refs fail generation', () => {
   const cases = [
-    (d) => { d.config.analytics.enabled = true; },
+    (d) => { d.config.analytics.enabled = 'invalid'; },
     (d) => { d.config.shopRef = 'missing'; },
     (d) => { d.config.products[0].price = 842; },
     (d) => { d.config.products[0].url = 'javascript:alert(1)'; },

@@ -22,7 +22,7 @@
   <meta name="theme-color" content="#0a0a0a">
   <link rel="stylesheet" href="/assets/css/goods.css">
 </head>
-<body class="goods-page">
+<body class="goods-page" data-profile-project="peakheadz_brand">
   <a class="goods-skip" href="#main">本文へ進む</a>
   <div class="goods-wrap">
     <header class="goods-header">
@@ -41,7 +41,7 @@
           <p class="goods-hero-text">仕事や暮らしの「あとちょっと面倒」から生まれた道具と、そのそばにいるキャラクター。ここでは、SUZURIのユキズ店で手に取れるものと、つくった背景を静かに紹介します。</p>
           <p class="goods-small-note">グッズの購入・決済・発送は、SUZURIのユキズ店で行われます。</p>
           <div class="goods-actions">
-            <a class="goods-button goods-primary" href="{{SHOP_URL}}" target="_blank" rel="noopener noreferrer">SUZURIショップを見る <span aria-hidden="true">↗</span></a>
+            <a class="goods-button goods-primary" href="{{SHOP_URL}}" target="_blank" rel="noopener noreferrer" data-mo-cta="suzuri_shop" data-mo-cta-group="profile_primary">SUZURIショップを見る <span aria-hidden="true">↗</span></a>
             <a class="goods-button" href="{{STORY_ARTICLE_URL}}" target="_blank" rel="noopener noreferrer">つくった背景を読む（note） <span aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -110,5 +110,11 @@
       <p>© PEAKHEADZ</p>
     </footer>
   </div>
+  <div class="site-utility-links"><a href="/privacy/">Privacy</a></div>
+  <div id="analytics-consent"></div>
+  <script src="/assets/market-observer/generated/runtime-package.js"></script>
+  <script src="/assets/market-observer/market-observer.js"></script>
+  <script src="/assets/market-observer/consent-banner.js"></script>
+  <script src="/assets/js/profile-observation.js"></script>
 </body>
 </html>

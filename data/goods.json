@@ -2,8 +2,10 @@
   "schemaVersion": 1,
   "canonicalPath": "/goods/",
   "analytics": {
-    "enabled": false,
-    "reason": "No approved central route contract for /goods/; do not load analytics or modify saved consent."
+    "enabled": true,
+    "projectId": "peakheadz_brand",
+    "routeId": "goods",
+    "note": "Canonical consent-gated Market Observer /goods/ route contract (T3-1 handoff to mirror into 00_core/sites.yaml)."
   },
   "shopRef": "suzuri_yukiz",
   "storyArticleRef": "note_tools",

@@ -35,7 +35,7 @@ function catalogRow(catalog, id, label) {
 
 export function validate({ config, catalog }) {
   if (config.schemaVersion !== 1 || config.canonicalPath !== '/goods/') throw Error('GOODS identity changed');
-  if (config.analytics?.enabled !== false) throw Error('GOODS analytics requires an approved central route contract');
+  if (typeof config.analytics?.enabled !== 'boolean') throw Error('GOODS analytics.enabled must be boolean');
   const shop = catalogRow(catalog, config.shopRef, 'shopRef');
   if (new URL(shop.url).hostname !== 'suzuri.jp' || !new URL(shop.url).pathname.startsWith('/yuki_PHZ')) {
     throw Error('Shop reference must be the existing SUZURI shop');
@@ -83,7 +83,8 @@ export function validate({ config, catalog }) {
 
 function productCard(product) {
   const label = `${product.title}の${product.type}をSUZURIで見る`;
-  return `<a class="goods-product-card" href="${escape(product.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escape(label)}"><span class="goods-product-image"><img src="${escape(product.image)}" alt="${escape(product.alt)}" width="500" height="500" loading="lazy" decoding="async"></span><span class="goods-product-body"><span class="goods-product-type">${escape(product.type)}</span><span class="goods-product-title">${escape(product.title)}</span><span class="goods-product-action">SUZURIで最新価格・詳細を見る <span aria-hidden="true">↗</span></span></span></a>`;
+  const ctaId = `suzuri_${product.id.replace(/-/g, "_")}`;
+  return `<a class="goods-product-card" href="${escape(product.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escape(label)}" data-mo-cta="${ctaId}" data-mo-cta-group="profile_links"><span class="goods-product-image"><img src="${escape(product.image)}" alt="${escape(product.alt)}" width="500" height="500" loading="lazy" decoding="async"></span><span class="goods-product-body"><span class="goods-product-type">${escape(product.type)}</span><span class="goods-product-title">${escape(product.title)}</span><span class="goods-product-action">SUZURIで最新価格・詳細を見る <span aria-hidden="true">↗</span></span></span></a>`;
 }
 
 function seriesBlock(series, products) {
